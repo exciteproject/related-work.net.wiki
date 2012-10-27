@@ -1,5 +1,7 @@
 # This is our RoadMap for the developement of related work
 
+* get source code and stuff consolidated in one repository
+* update links to source code in old blogposts
 * get the very first demo on gwt and arxive data set out
 
 ## license issues 
