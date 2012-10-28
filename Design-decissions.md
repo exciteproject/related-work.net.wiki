@@ -30,6 +30,8 @@ in order to save space one could just cache the transferable containers.
 
 consider html5 even enables to store those things persistantly
 
+### caching strategy
+Even though those thoughts are nice, we need a more sophisticated caching strategy. especially we need to know how long to hold things in cache and also how to communicate from server to clients if locally cached objects are updated (server push?)
 
 ## SAME AS QUESTION 
 it is really hard to decide weather same as edges should be included. an querries are getting more complex. or if nodes should really be merged in the backend, keeping some backup of the old one or different rdf serializations!
