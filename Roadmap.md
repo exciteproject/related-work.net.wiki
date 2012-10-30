@@ -12,29 +12,22 @@ This brings a hughe speed advantage in comparison with the python/WSGI technolog
 
 The basic site structure is as follows:
 
-* Front page 
-
+* Front page  
   Sparse page with a big search box, some example searches and 
   links to further information about the project.
 
-
-* Search results
-
+* Search results  
   Displaying articles and authors matching the querry.
 
-* Article pages
-
+* Article pages  
   Displaying metadata, references and citations.
   Furthermore we suggest related-work that might be interesting for the user on the side.
 
-* Author pages
-
+* Author pages  
   Display papers written by the author.
   Find coauthors, and other authors the user might be interested in.
 
-
 ## Datasets
-
 We are currently working with data extracted from [www.arxiv.org](arxiv) in March 2012.
 In the future we plan to import further datasets, including:
 * [http://www.ncbi.nlm.nih.gov/pmc/](pubmed central) 
@@ -44,7 +37,6 @@ In the future we plan to import further datasets, including:
 There is already progress on the pubmed data.
 
 ## RDF Export and Ontologies
-
 We want to make our data available in machine readable form
 following an RDF standard. We will provide:
 
@@ -55,7 +47,6 @@ following an RDF standard. We will provide:
 We still have to decide which exact formats/ontologies to use. 
 
 ## Documentation
-
 For the release we want to get our documentation up to date. People should be able
 to run the system on their own computers and understand the sources easily if they want to.
 
@@ -66,7 +57,6 @@ Todo:
 * blog posts about the process
 
 ## Licensing
-
 We plan to publish all of our source code and data (!) under an open license.
 However, we still have to:
 
@@ -75,7 +65,8 @@ However, we still have to:
 
 
 ## User generated content
-users can
+
+We want to enable users to
 * provide data for recommender by surf behavior
 * provide links to resources
 * find double entries (clean up the data base in general)
