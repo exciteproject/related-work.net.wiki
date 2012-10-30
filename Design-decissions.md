@@ -18,6 +18,8 @@ where rw: is our usual prefix
 dm: stands for data mining. 
 this can for example be done to calculate the coauthor graph.
 
+**really important** every time a page is requested one can decide at what time the last data mining of this page took place. If it is to far in the past one can push the node to a toDoDataMiningQueue(). The elements from the queue are always taken by an ever running serverside script that recalculates everthing in the neighbourhood of the queue. One can add random to the process of pushing to the queue and also other metrics than time. In any case since data mining are always local queries this should work as a strategy.
+
 ## Caching 
 ### serverside
 for pages with really high Page Rank or which are retrieved often we put the query results into a query result cache! (could also be a document store or something similar! since query results are serializable they can even be written to disk!)
