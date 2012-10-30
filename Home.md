@@ -1,5 +1,7 @@
 Welcome to the related-work.net wiki!
 
-find more info for our future work in our [[Roadmap]]
+Find information about our release plans [[Roadmap]]
 
-find some thoughts on [[Design Decissions]]
+Current open ends, on which we are working [[Open ends]]
+
+Some thoughts on general [[Design Decissions]]
