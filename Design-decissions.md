@@ -47,3 +47,8 @@ after discussion it will be solved as follows:
 * old URIs will redirect to new
 * original uris will be stored as properties.
 * the node that corresponds to the refnode will change uri to outdated and will not be indexable anymore.
+
+## Database queries and connections
+if using Neo4j first benchmarks show the following: 
+Using the java API is about 25% faster than using the Traversal framworks and outperforms cypher Query Language by a factor of 8 till 9. 
+Also we realized that queries are evaluated fast if using EmbeddedReadOnlyGraphDatabase. Therefor it might make sense to maintain two data base connections. One just for reading. and one for writing! Question that needs to be evaluated: will the the readonly version be able to read stuff that was written by the other connection? My guess would be yes.
