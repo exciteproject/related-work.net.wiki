@@ -5,3 +5,5 @@ Find information about our release plans [[Roadmap]]
 Current open ends, on which we are working [[Open ends]]
 
 Some thoughts on general [[Design Decissions]]
+
+Join our Brainstorming for [[IconSet]]s
