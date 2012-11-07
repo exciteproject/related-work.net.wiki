@@ -15,3 +15,5 @@ Read more on [[Internationalization]]
 Thoughts on Email address matching [[EmailMatching]]
 
 we should use: http://en.gravatar.com/site/implement/
+
+making gwt indexable by search engines: https://developers.google.com/webmasters/ajax-crawling/
