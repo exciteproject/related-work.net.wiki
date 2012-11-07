@@ -9,3 +9,5 @@ Some thoughts on general [[Design Decissions]]
 Join our Brainstorming for [[IconSet]]s
 
 There is also a list of [[UserInterface]] functionalities
+
+Read more on [[Internationalization]]
