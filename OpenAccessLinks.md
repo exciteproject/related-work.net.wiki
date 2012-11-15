@@ -1,8 +1,8 @@
-== organizations
-http://okfn.org/
+## organizations
+* http://okfn.org/
 
-== blogs
+## blogs
 * http://oanow.org/
 
-== preprint arxives / data sources
+## preprint arxives / data sources
 * http://arxiv.org
