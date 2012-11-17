@@ -7,19 +7,19 @@ the following is a list (not ordered by priority) of features that should be inc
 - Searchbox
 - Login
   
-### rwBody
+### rwBody  
 - rwContent
   - Paper page
   - Authors page
   - Search results
 
-- rwSidebar
+- rwSidebar  
   - Surfhistory
   - Personal recomendations
   - Login
   - Social Features
   
-- Tools
+- Tools  
   - Listings
   - Session handling
   - Autocompletion
