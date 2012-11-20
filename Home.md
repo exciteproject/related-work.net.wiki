@@ -2,7 +2,7 @@ Welcome to the related-work.net wiki!
 
 Find information about our release plans [[Roadmap]]
 
-Current open ends, on which we are working [[Open ends]]
+Current open ends, on which we are working [[Open ends]] and [[Improvements]].
 
 Some thoughts on general [[Design Decissions]]
 
