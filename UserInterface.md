@@ -13,11 +13,37 @@ the following is a list (not ordered by priority) of features that should be inc
   - Authors page
   - Search results
 
-- rwSidebar  
-  - Surfhistory
-  - Personal recomendations
+- rwSidebar  (much of the sidebar can be user generated content and will be verfied after editing)
+  - AuthorPage
+    - Website
+    - reputation scores (citation, H, pagerank, related work internal scores)
+    - twitter handle
+    - Attanded universities
+    - Send Privae message
+    - Follow (probably star bookmark) 
+    - tagging box and tags (discuss if we want a taxonomy)
+    - IDEA: similar authors as Tagcloud
+    - PhD advisor
+    - students
+  - PaperPage
+    - Download PDF
+    - Upload PDF
+    - Add Slides (link or pdf)
+    - Add video of talk
+    - Bookmark paper (also via star)
+    - Report wrong content (amazingly this link is a huge prevention of bad content)
+    - tagging box and tags
+    - IDEA: similar papers as Tagcloud
+  - serpPage
+    - similar search queries (maybe as tag cloud)
+    - statistics on search results?
+    - bookmark?
+    - recent searches by user!
+  - Surfhistory ?
+  - Personal recomendations ?
   - Login
-  - Social Features
+  - search box
+  - Social Features ?
   
 - Tools  
   - Listings
