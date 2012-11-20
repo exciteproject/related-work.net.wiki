@@ -1,5 +1,5 @@
 # Improvements
-# Data model
+## Data model
 
 We currently use a neo4j graph database with a very simple design,
 which is oriented at the arxiv meta data. We want to redesign our
@@ -24,9 +24,9 @@ competitive preformance measures when called from the JAVA api. We
 want to avoid performance sacrifices by unncessarily complex layout or
 large amounts of data stored in the nodes/relations.
 
-# Bulk import 
+## Bulk import 
 
-## Arxiv 
+### Arxiv 
 The metadata and reference extraction is in pretty good
 shape. Structural improvements are possible but require work.
 
@@ -46,7 +46,7 @@ shape. Structural improvements are possible but require work.
   Sometimes some Latex markup survives to the extraction process.
   
 
-## Pubmed Central
+### Pubmed Central
 The PubMedCentral (PMC) dataset contains metadata, reference and
 fulltext infromation if ca. 400.000 articles which are extensively
 marked up in XML.
@@ -64,7 +64,7 @@ Alex Dutton has written scripts which can do much more
 It would be great to have Alex's scripts working for us.
 
 
-## CrossRef
+### CrossRef
 We want to import data from here in the near future. E.g. from nature
 and science. However, nothing has happend, yet.
 
@@ -78,7 +78,7 @@ Tasks:
 * Write import scripts
 
 
-# Continues import
+## Continues import
 
 The website should be continuesly updated, when new papers are published.
 
@@ -97,7 +97,7 @@ This task is tricky since it involves many different processes which
 have to be very relieable and have to talk to each other. 
 
 
-# Front End
+## Front End
 
 We are in the process of redesinging our front end using Googles' GWTP
 framework. There are a ton of open ends here which are documented
