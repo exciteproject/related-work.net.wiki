@@ -73,7 +73,7 @@ Tasks:
 * Write import scripts
 
 
-## Other Open Access Publishers
+### Other Publishers
 * Define exchange format
 * Write import scripts
 
