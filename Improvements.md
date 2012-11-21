@@ -101,4 +101,4 @@ have to be very relieable and have to talk to each other.
 
 We are in the process of redesinging our front end using Googles' GWTP
 framework. There are a ton of open ends here which are documented
-elsewere in this wiki.
+[[UserInterface|else where in the wiki]].
