@@ -1,3 +1,6 @@
+we should also use the review ontology
+http://vocab.org/review/terms.html#
+
 # Arxiv Metadata format:
 
 
