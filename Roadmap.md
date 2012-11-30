@@ -46,6 +46,8 @@ following an RDF standard. We will provide:
 
 We still have to decide which exact formats/ontologies to use. 
 
+http://vocab.org/review/terms.html#
+
 ## Documentation
 For the release we want to get our documentation up to date. People should be able
 to run the system on their own computers and understand the sources easily if they want to.
