@@ -2,13 +2,15 @@ Welcome to the related-work.net wiki!
 
 ## Develpment status
 
-Current open ends, on which we are working [[Open ends]] and [[Improvements]].
+Immidiate [[Todo List]]
 
 Find information about our release plans [[Roadmap]]
 
 Guidelines for [[ListPresenter]]
 
 ## Future plans / Goals
+
+Big open problems: [[Open ends]] and [[Improvements]].
 
 Some thoughts on general [[Design Decissions]]
 
@@ -31,4 +33,3 @@ List of [[OpenAccessLinks]]
 We should use: http://en.gravatar.com/site/implement/
 
 Making gwt indexable by search engines: https://developers.google.com/webmasters/ajax-crawling/
-
