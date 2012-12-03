@@ -6,7 +6,7 @@ Current open ends, on which we are working [[Open ends]] and [[Improvements]].
 
 Find information about our release plans [[Roadmap]]
 
-Guidelines for ListPresenter [[ListPresenters]]
+Guidelines for [[ListPresenter]]
 
 ## Future plans / Goals
 
