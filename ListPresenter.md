@@ -72,4 +72,8 @@ Requirement: different widths/CSS styles of presenters.
                                    sorted by relvance / ...
 
 
+### tabPanels
+discussions show that it probably makes sense to have a gneral tab panel where the first tab is a mixture of all other tabs and other tabs act like filters. 
 
+In this sense lists will probably go over the entire screen (being reusable for search)
+tabPanels can also act as wrapper for discussions.
