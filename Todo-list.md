@@ -35,6 +35,13 @@ Discussions and Comments
 ** One comment stream (as opposed to comment tree)
 ** Voting features
 
+### ideas
+* tab browsing for dicussions
+** questions
+** review
+** summaries
+** general discussions / comments / 
+
 ### Implementation
 * Discussion presenter is injected on Author/Paper pages (debatable cf. Rene)
 * Heinrich has not made up his mind, how to implement that.
@@ -51,4 +58,7 @@ Implementation:
 * Get the usability just right by talking to Günther :)
 * Various Classes/Abstraction layers for different List(Element)Presenters
 
-
+### Wiki / Usergenerated Content / 
+* let users add a website for an author
+* let users be able to upload a paper with PDF
+* let users add slides to a paper
