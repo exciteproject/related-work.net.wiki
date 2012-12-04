@@ -32,15 +32,15 @@ Discussions and Comments
 ### Decisions
 * Discussion data is stored in the Neo4J db.
 * Design is oriented at Math/StackOverflow
-** One comment stream (as opposed to comment tree)
-** Voting features
+* * One comment stream (as opposed to comment tree)
+* * Voting features
 
 ### ideas
 * tab browsing for dicussions
-** questions
-** review
-** summaries
-** general discussions / comments / 
+* * questions
+* * review
+* * summaries
+* * general discussions / comments / 
 
 ### Implementation
 * Discussion presenter is injected on Author/Paper pages (debatable cf. Rene)
