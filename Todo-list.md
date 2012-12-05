@@ -42,6 +42,16 @@ Discussions and Comments
 * * summaries
 * * general discussions / comments / 
 
+### Requiremens
+* TabPanel (to store various kinds of dicusions (see idea section above))
+* extending RPC Calls for pages with discussion in order to get the data
+* creating a data base Desing for discussions (Topics start from Page (author, paper) where there take place and also from the author who initiated the discussion. Since dopics can have different kinds it probably makes sense to reserve different edge types for different kind of discussions. answers are linked list with topic at head)
+* what is the best way to communicate with the server for reading
+* a workflow for submitting new content has to be established.
+* voting features have to be established
+* markup of content (different formats but especially markdown) should be allowed
+* connection with session and user management
+
 ### Implementation
 * Discussion presenter is injected on Author/Paper pages (debatable cf. Rene)
 * Heinrich has not made up his mind, how to implement that.
