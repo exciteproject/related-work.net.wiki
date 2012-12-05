@@ -13,6 +13,8 @@ Guidelines for [[ListPresenter]]
 
 ## Future plans / Goals
 
+[[Todo After First Demo Release]]
+
 Big open problems: [[Open ends]] and [[Improvements]].
 
 Some thoughts on general [[Design Decissions]]
