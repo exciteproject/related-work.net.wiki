@@ -1,21 +1,46 @@
-The main TODOs at the moment are:
+For the first release we have the following main TODOs left:
 
-* Session management
-* User management
-* Discussions and Comments
-* List Presenter
+1. Fix design  
+   a) Search results  
+   b) Author  
+   c) Paper  
+   d) Main layout  
+   e) Home  
+2. Fix list presenters  
+   layout, scores  
+3. Fix usermanagement  
+   server logic, Email support
+4. Implement new features  
+   a) Loading status widget
+   b) discussion system
+   c) follow button  
+   d) sidebar: add content  
+5. Check db  
+   authors unique? datamining ok?
 
-Session management
-------------------
 
-SessionInformationObject (SIO) stores all session data on the client.
-* Logs browsing behaviour in standard format
-* Persistent storage in Browser (HTML5 / Cookies)
-* Send to the Server in regular intervals / special events.
-* Stored in flat files on server
+Design
+------
+### TODOs
+a) Search results  
+Use usual list presenter  
+b) Author   
+c) Paper  
+decide layout, draw pictures.  
+d) Main layout  
+fixed width, like github.com   
+e) Home screen   
+big search box in the middle   
+links to example searches/authors/papers   
 
-User Management
----------------
+Usermanagement
+--------------
+
+### TODOs
+* send email from webserver
+* implement new user server logic: validate email, etc.
+* implement login logic: check password.
+
 
 ### Decisions
 * Userdata is stored in the Neo4J db.
@@ -24,7 +49,20 @@ User Management
 ### Implementation
 Serverside UserInformationObject  
 * Handles new user registration (sends emails/waits for response)
-* Carries a list of SessionIds associated to the ssername
+* Carries a list of SessionIds associated to the username
+
+
+New Features
+------------
+### Loading status widget
+(hidden) div in main presenter, listents to events.
+
+### Follow button  
+* toggle follow unfollow
+* send RPC calls / store in db
+
+### Sidebar add content  
+* simple presenter allowing to add links to other resources
 
 Discussions and Comments
 ------------------------
@@ -55,6 +93,18 @@ Discussions and Comments
 ### Implementation
 * Discussion presenter is injected on Author/Paper pages (debatable cf. Rene)
 * Heinrich has not made up his mind, how to implement that.
+
+
+Session management
+------------------
+
+SessionInformationObject (SIO) stores all session data on the client.
+* Logs browsing behaviour in standard format
+* Persistent storage in Browser (HTML5 / Cookies)
+* Send to the Server in regular intervals / special events.
+* Stored in flat files on server
+
+
 
 List Presenters
 ---------------
