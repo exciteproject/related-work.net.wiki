@@ -1,21 +1,21 @@
 For the first release we have the following main TODOs left:
 
-1. Fix design rene
+1. Fix design (Rene)  
    a) Search results  
    b) Author  
    c) Paper  
    d) Main layout  
    e) Home  
-2. Fix list presenters rene
+2. Fix list presenters (Rene)  
    layout, scores  
-3. Fix usermanagement  
+3. Fix usermanagement  (Heinrich)  
    server logic, Email support
 4. Implement new features  
-   a) Loading status widget
-   b) discussion system xinruo
+   a) Loading status widget (Heinrich)  
+   b) discussion system (Xinruo)  
    c) follow button  
-   d) sidebar: add content rene
-5. Check db rene
+   d) sidebar: add content (Rene)  
+5. Check db (Rene)  
    authors unique? datamining ok?
 
 
