@@ -35,3 +35,6 @@ to get the development server running.
 Your fine lets go.
 ## deployment
 soon to come. 
+
+## Known Problems
+* "no lucene provider found" -- copy libs into war/WAR-INF/lib folder.
